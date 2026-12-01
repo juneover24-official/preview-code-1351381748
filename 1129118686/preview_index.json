@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1129118686",
-  "updated_at": "2026-12-01T12:58:00+00:00",
+  "updated_at": "2026-12-01T13:00:50+00:00",
   "skins": [
     {
       "name": "小忻の红苹果_脆大",
@@ -373,6 +373,13 @@
       "thumb": "小忻の薄巧制品闷小.bds_py_26_light_thumb.png",
       "full": "小忻の薄巧制品闷小.bds_py_26_light_thumb.png",
       "file_id": "de37a4c73d2b0a90893a8821aab1143b"
+    },
+    {
+      "name": "小忻の薄巧制品 闷大",
+      "file": "小忻の薄巧制品闷大.bds",
+      "thumb": "小忻の薄巧制品闷大.bds_py_26_light_thumb.png",
+      "full": "小忻の薄巧制品闷大.bds_py_26_light_thumb.png",
+      "file_id": "d9861da5e9e5b88992e6442ad6a5f7b0"
     }
   ]
 }
