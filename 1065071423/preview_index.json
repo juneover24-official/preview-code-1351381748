@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1065071423",
-  "updated_at": "2026-12-03T05:44:23+00:00",
+  "updated_at": "2026-12-03T06:36:47+00:00",
   "skins": [
     {
       "name": "香锅麻辣拌",
@@ -100,6 +100,13 @@
       "thumb": "小忻の糖醋排骨脆.bdi_py_26_light_thumb.png",
       "full": "小忻の糖醋排骨脆.bdi_py_26_light_thumb.png",
       "file_id": "f8f80367cdbf95fc0420ab6d960593a4"
+    },
+    {
+      "name": "小忻の糖醋排骨 闷无漂",
+      "file": "小忻の糖醋排骨闷无漂.bds",
+      "thumb": "小忻の糖醋排骨闷无漂.bds_py_26_light_thumb.png",
+      "full": "小忻の糖醋排骨闷无漂.bds_py_26_light_thumb.png",
+      "file_id": "fafa7bef0970a7c0bfc45f6a07fe4fb2"
     }
   ]
 }
