@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1131603527",
-  "updated_at": "2026-12-07T15:33:02+00:00",
+  "updated_at": "2026-12-07T15:33:24+00:00",
   "skins": [
     {
       "name": "小忻の红苹果",
@@ -368,13 +368,6 @@
       "file_id": "5404b41d6f26962c0593c6358543136f"
     },
     {
-      "name": "薄巧制品",
-      "file": "薄巧制品.sgb",
-      "thumb": "薄巧制品.sgb_py_26_light_thumb.png",
-      "full": "薄巧制品.sgb_py_26_light_thumb.png",
-      "file_id": "74ac4d3c3ead4383d470af33f7c1b9c9"
-    },
-    {
       "name": "小忻の薄巧制品",
       "file": "小忻の薄巧制品脆小无漂.bdi",
       "thumb": "小忻の薄巧制品脆小无漂.bdi_py_26_light_thumb.png",
@@ -492,6 +485,13 @@
       "thumb": "芭乐气泡水.sgb_py_26_light_thumb.png",
       "full": "芭乐气泡水.sgb_py_26_light_thumb.png",
       "file_id": "aa358f1cca17eefab53fe5df51951797"
+    },
+    {
+      "name": "薄巧制品",
+      "file": "薄巧制品.sgb",
+      "thumb": "薄巧制品.sgb_py_26_light_thumb.png",
+      "full": "薄巧制品.sgb_py_26_light_thumb.png",
+      "file_id": "74ac4d3c3ead4383d470af33f7c1b9c9"
     }
   ]
 }
