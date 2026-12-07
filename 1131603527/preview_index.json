@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1131603527",
-  "updated_at": "2026-12-07T15:09:54+00:00",
+  "updated_at": "2026-12-07T15:10:57+00:00",
   "skins": [
     {
       "name": "小忻の红苹果",
@@ -460,13 +460,6 @@
     },
     {
       "name": "小忻の芭乐气泡水",
-      "file": "小忻の芭乐气泡水闷大无漂.bdi",
-      "thumb": "小忻の芭乐气泡水闷大无漂.bdi_py_26_light_thumb.png",
-      "full": "小忻の芭乐气泡水闷大无漂.bdi_py_26_light_thumb.png",
-      "file_id": "723a0514558fab7424fddabc200c2e60"
-    },
-    {
-      "name": "小忻の芭乐气泡水",
       "file": "小忻の芭乐气泡水脆大无漂.bdi",
       "thumb": "小忻の芭乐气泡水脆大无漂.bdi_py_26_light_thumb.png",
       "full": "小忻の芭乐气泡水脆大无漂.bdi_py_26_light_thumb.png",
@@ -478,6 +471,13 @@
       "thumb": "小忻の芭乐气泡水闷小无漂.bdi_py_26_light_thumb.png",
       "full": "小忻の芭乐气泡水闷小无漂.bdi_py_26_light_thumb.png",
       "file_id": "fa77c6985606021de6f98846f51301f7"
+    },
+    {
+      "name": "小忻の芭乐气泡水",
+      "file": "小忻の芭乐气泡水闷大无漂.bdi",
+      "thumb": "小忻の芭乐气泡水闷大无漂.bdi_py_26_light_thumb.png",
+      "full": "小忻の芭乐气泡水闷大无漂.bdi_py_26_light_thumb.png",
+      "file_id": "723a0514558fab7424fddabc200c2e60"
     }
   ]
 }
