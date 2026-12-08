@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1129118686",
-  "updated_at": "2026-12-08T09:26:44+00:00",
+  "updated_at": "2026-12-08T11:03:35+00:00",
   "skins": [
     {
       "name": "小忻の红苹果_脆大",
@@ -485,6 +485,13 @@
       "thumb": "小忻の芭乐气泡水闷大无漂.bds_py_26_light_thumb.png",
       "full": "小忻の芭乐气泡水闷大无漂.bds_py_26_light_thumb.png",
       "file_id": "78596b658545fb8d9892de386d6e6421"
+    },
+    {
+      "name": "芭乐气泡水",
+      "file": "芭乐气泡水.sgb",
+      "thumb": "芭乐气泡水.sgb_py_26_light_thumb.png",
+      "full": "芭乐气泡水.sgb_py_26_light_thumb.png",
+      "file_id": "30c4d15dc3ec2c495d153f312c36d9a0"
     }
   ]
 }
