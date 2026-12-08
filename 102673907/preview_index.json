@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "102673907",
-  "updated_at": "2026-11-26T12:18:27+00:00",
+  "updated_at": "2026-12-08T11:30:21+00:00",
   "skins": [
     {
       "name": "小忻の白桃闷大无漂",
@@ -22,6 +22,13 @@
       "thumb": "香锅麻辣拌.sgb_py_26_light_thumb.png",
       "full": "香锅麻辣拌.sgb_py_26_light_thumb.png",
       "file_id": "67c382e9a299d08cbeea418894c90885"
+    },
+    {
+      "name": "芭乐气泡水",
+      "file": "芭乐气泡水.sgb",
+      "thumb": "芭乐气泡水.sgb_py_26_light_thumb.png",
+      "full": "芭乐气泡水.sgb_py_26_light_thumb.png",
+      "file_id": "24bc03c41f62c7fd660af49a70388857"
     }
   ]
 }
