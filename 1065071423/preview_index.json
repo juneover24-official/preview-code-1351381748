@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1065071423",
-  "updated_at": "2026-12-03T06:40:48+00:00",
+  "updated_at": "2026-12-08T14:18:56+00:00",
   "skins": [
     {
       "name": "香锅麻辣拌",
@@ -128,6 +128,13 @@
       "thumb": "小忻の糖醋排骨脆无漂.bdi_py_26_light_thumb.png",
       "full": "小忻の糖醋排骨脆无漂.bdi_py_26_light_thumb.png",
       "file_id": "4f87057fd0166a9855b71a7dc18264a7"
+    },
+    {
+      "name": "爆炒香辣蟹",
+      "file": "爆炒香辣蟹.sgb",
+      "thumb": "爆炒香辣蟹.sgb_py_26_light_thumb.png",
+      "full": "爆炒香辣蟹.sgb_py_26_light_thumb.png",
+      "file_id": "faca5e083d1e3d16f347d3c86bb9b01f"
     }
   ]
 }
