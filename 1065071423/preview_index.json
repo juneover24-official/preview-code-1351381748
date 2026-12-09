@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1065071423",
-  "updated_at": "2026-12-09T06:11:15+00:00",
+  "updated_at": "2026-12-09T06:12:44+00:00",
   "skins": [
     {
       "name": "香锅麻辣拌",
@@ -212,6 +212,13 @@
       "thumb": "小忻の爆炒香辣蟹闷大无漂.bds_py_26_light_thumb.png",
       "full": "小忻の爆炒香辣蟹闷大无漂.bds_py_26_light_thumb.png",
       "file_id": "ecc4b6c3320c41e9a685feb7e4e78038"
+    },
+    {
+      "name": "小忻の爆炒香辣蟹",
+      "file": "小忻の爆炒香辣蟹脆大无漂.bdi",
+      "thumb": "小忻の爆炒香辣蟹脆大无漂.bdi_py_26_light_thumb.png",
+      "full": "小忻の爆炒香辣蟹脆大无漂.bdi_py_26_light_thumb.png",
+      "file_id": "04fa922bb0d1b952b2989ed0ff0f17d0"
     }
   ]
 }
