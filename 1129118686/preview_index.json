@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1129118686",
-  "updated_at": "2026-12-14T13:50:42+00:00",
+  "updated_at": "2026-12-14T15:21:00+00:00",
   "skins": [
     {
       "name": "小忻の红苹果_脆大",
@@ -548,6 +548,13 @@
       "thumb": "小忻の草莓珍珠奶茶脆小无漂.bds_py_26_light_thumb.png",
       "full": "小忻の草莓珍珠奶茶脆小无漂.bds_py_26_light_thumb.png",
       "file_id": "2aef68ad900354867e9121ee18f14757"
+    },
+    {
+      "name": "草莓珍珠奶茶",
+      "file": "草莓珍珠奶茶.sgb",
+      "thumb": "草莓珍珠奶茶.sgb_py_26_light_thumb.png",
+      "full": "草莓珍珠奶茶.sgb_py_26_light_thumb.png",
+      "file_id": "511faee84c10e3d21a71d47d4429244e"
     }
   ]
 }
