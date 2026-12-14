@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1065071423",
-  "updated_at": "2026-12-14T14:12:24+00:00",
+  "updated_at": "2026-12-14T14:12:41+00:00",
   "skins": [
     {
       "name": "香锅麻辣拌",
@@ -310,6 +310,13 @@
       "thumb": "小忻の麻婆豆腐脆大无漂.bds_py_26_light_thumb.png",
       "full": "小忻の麻婆豆腐脆大无漂.bds_py_26_light_thumb.png",
       "file_id": "04a67e6ad78588d771b37add45c783a7"
+    },
+    {
+      "name": "小忻の麻婆豆腐脆小",
+      "file": "小忻の麻婆豆腐脆小.bds",
+      "thumb": "小忻の麻婆豆腐脆小.bds_py_26_light_thumb.png",
+      "full": "小忻の麻婆豆腐脆小.bds_py_26_light_thumb.png",
+      "file_id": "c9ad6b86d23937c13b8104a8db4f6cee"
     }
   ]
 }
