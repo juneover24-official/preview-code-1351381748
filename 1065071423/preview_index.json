@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1065071423",
-  "updated_at": "2026-12-19T17:29:18+00:00",
+  "updated_at": "2026-12-20T02:38:20+00:00",
   "skins": [
     {
       "name": "香锅麻辣拌",
@@ -401,6 +401,13 @@
       "thumb": "小忻の蜜汁红烧肉闷大.bds_py_26_light_thumb.png",
       "full": "小忻の蜜汁红烧肉闷大.bds_py_26_light_thumb.png",
       "file_id": "bebc9adac17395add9854d94da79b5c4"
+    },
+    {
+      "name": "小忻の蜜汁红烧肉",
+      "file": "小忻の蜜汁红烧肉闷小.bdi",
+      "thumb": "小忻の蜜汁红烧肉闷小.bdi_py_26_light_thumb.png",
+      "full": "小忻の蜜汁红烧肉闷小.bdi_py_26_light_thumb.png",
+      "file_id": "349d00a1797ce9a9e23bdc0042253b83"
     }
   ]
 }
