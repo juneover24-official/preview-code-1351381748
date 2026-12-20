@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1132272958",
-  "updated_at": "2026-12-20T04:42:05+00:00",
+  "updated_at": "2026-12-20T04:45:03+00:00",
   "skins": [
     {
       "name": "小忻の抹茶蓝椰脆小",
@@ -51,6 +51,13 @@
       "thumb": "小忻の抹茶蓝椰闷小无漂.bds_py_26_light_thumb.png",
       "full": "小忻の抹茶蓝椰闷小无漂.bds_py_26_light_thumb.png",
       "file_id": "f0117dbc3566281062b75678ece69d44"
+    },
+    {
+      "name": "小忻の抹茶蓝椰闷大无漂",
+      "file": "小忻の抹茶蓝椰闷大无漂.bds",
+      "thumb": "小忻の抹茶蓝椰闷大无漂.bds_py_26_light_thumb.png",
+      "full": "小忻の抹茶蓝椰闷大无漂.bds_py_26_light_thumb.png",
+      "file_id": "ff1a0f26e2dbc46b9c66586777ad550f"
     }
   ]
 }
