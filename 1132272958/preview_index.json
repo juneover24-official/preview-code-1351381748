@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "1132272958",
-  "updated_at": "2027-01-01T16:09:31+00:00",
+  "updated_at": "2027-01-01T16:09:43+00:00",
   "skins": [
     {
       "name": "小忻の抹茶蓝椰脆小",
@@ -137,13 +137,6 @@
       "file_id": "7a68f050b5ff54fc4570a47ed1c5ed4e"
     },
     {
-      "name": "小忻の奶油栗子脆大",
-      "file": "小忻の奶油栗子脆大.bds",
-      "thumb": "小忻の奶油栗子脆大.bds_py_26_light_thumb.png",
-      "full": "小忻の奶油栗子脆大.bds_py_26_light_thumb.png",
-      "file_id": "03343c36f0e903d56abfd81ec7fded51"
-    },
-    {
       "name": "小忻の奶油栗子脆大无漂",
       "file": "小忻の奶油栗子脆大无漂.bds",
       "thumb": "小忻の奶油栗子脆大无漂.bds_py_26_light_thumb.png",
@@ -170,6 +163,13 @@
       "thumb": "小忻の奶油栗子闷大无漂.bds_py_26_light_thumb.png",
       "full": "小忻の奶油栗子闷大无漂.bds_py_26_light_thumb.png",
       "file_id": "b1aa439a3885b38288a7475667e394f5"
+    },
+    {
+      "name": "小忻の奶油栗子脆大",
+      "file": "小忻の奶油栗子脆大.bds",
+      "thumb": "小忻の奶油栗子脆大.bds_py_26_light_thumb.png",
+      "full": "小忻の奶油栗子脆大.bds_py_26_light_thumb.png",
+      "file_id": "03343c36f0e903d56abfd81ec7fded51"
     }
   ]
 }
