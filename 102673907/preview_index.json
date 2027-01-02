@@ -1,7 +1,7 @@
 {
   "qq_number": "1351381748",
   "group_number": "102673907",
-  "updated_at": "2027-01-02T05:39:22+00:00",
+  "updated_at": "2027-01-02T06:46:36+00:00",
   "skins": [
     {
       "name": "小忻の白桃闷大无漂",
@@ -43,6 +43,13 @@
       "thumb": "小忻の圣诞小宠闷.bdi_py_26_light_thumb.png",
       "full": "小忻の圣诞小宠闷.bdi_py_26_light_thumb.png",
       "file_id": "2ffb931299f07808bb4734a1e65e4ed1"
+    },
+    {
+      "name": "小忻の風味寿司",
+      "file": "小忻の風味寿司闷小.bdi",
+      "thumb": "小忻の風味寿司闷小.bdi_py_26_light_thumb.png",
+      "full": "小忻の風味寿司闷小.bdi_py_26_light_thumb.png",
+      "file_id": "a13df739ce038f8160a30ebfdbd0cfe9"
     }
   ]
 }
